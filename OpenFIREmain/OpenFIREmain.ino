@@ -261,12 +261,12 @@ static void HandleRunHotkeys()
             if (!FW_Common::buttons.analogOutput || !Gamepad16.stickRight) {
                 FW_Common::buttons.analogOutput = !FW_Common::buttons.analogOutput;
             }
-            Gamepad16.stickRight = false;
+            Gamepad16.stickRight = true;
         } else if (FW_Common::buttons.pressedReleased == FW_Const::AnalogOutputToggleRightBtnMask) {
             if (!FW_Common::buttons.analogOutput || Gamepad16.stickRight) {
                 FW_Common::buttons.analogOutput = !FW_Common::buttons.analogOutput;
             }
-            Gamepad16.stickRight = true;
+            Gamepad16.stickRight = false;
         }
     }
 }
